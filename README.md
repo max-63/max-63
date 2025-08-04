@@ -19,20 +19,17 @@
 
 ## 📂 Projets en cours
 | Projet | Description | Statut |
-|-------|-------------|--------|
+|--------|-------------|--------|
 | 📚 [Gestion de Livres](https://github.com/max-63/gestion-livres) | Logiciel simple pour gérer une collection de livres. | 🟢 Terminé |
-| 📝 [Task-Gest](https://github.com/max-63/task-gest) | Application pour organiser des tâches par projet. | 🔧 En développement |
+| 📝 [Facturo](https://github.com/max-63/Facturo) | Une application pour les microentreupreuneur qui leur permet de crer des factures, paiements et dépenses, un page qui synthétise, compare ... | 🔧 En développement |
 
 ---
 
-## 🏅 Badges GitHub
+## 🏅 Stats GitHub
 
-![Stars](https://img.shields.io/github/stars/max-63?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/max-63?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/max-63?style=for-the-badge)
-![PRs](https://img.shields.io/github/issues-pr/max-63?style=for-the-badge)
-![Contributeurs](https://img.shields.io/github/contributors/max-63?style=for-the-badge)
-![Licence](https://img.shields.io/github/license/max-63?style=for-the-badge)
+![GitHub followers](https://img.shields.io/github/followers/max-63?style=for-the-badge)
+![GitHub User's stars](https://img.shields.io/github/stars/max-63?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/max-63/gestion-livres?style=for-the-badge)
 
 ---
 
